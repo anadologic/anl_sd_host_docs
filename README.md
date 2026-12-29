@@ -28,16 +28,19 @@ This implementation handles raw sectors. Filesystem management and DMA belong to
 
 ## What passed on hardware?
 
-**Both designs passed a read-only test on the same 32 GB microSD card** in a Nexys A7-100T. Each initialized the card, read sectors 0 and 1 twice over the four-lane bus and verified both passes. The two designs also agreed on capacity and checksum.
+**Native and AXI4-Lite passed read, write, readback and restore tests in both 1-bit and 4-bit modes.** A Nexys A7-100T accessed one 32 GB microSD card at a configured 25 MHz. A separate USB reader confirmed that the two modified sectors matched the original 1,024 bytes exactly.
 
 | Observed result | Native | AXI4-Lite |
 | --- | ---: | ---: |
-| Sector reads | 4 | 4 |
+| 1-bit write, readback and restore | PASS | PASS |
+| 4-bit write, readback and restore | PASS | PASS |
+| Temporary pattern CRC32 at LBAs 2048–2049 | `BD55958E` | `BD55958E` |
+| Restored CRC32 at LBAs 2048–2049 | `EFB5AF2E` | `EFB5AF2E` |
 | Reported capacity in 512-byte sectors | 60,553,216 | 60,553,216 |
 | CRC32 of the first 1,024 bytes | `B85EBF2B` | `B85EBF2B` |
 | Result code | `00` | `00` |
 
-The test establishes repeatability over two sectors on one card. It did not use an independent reference image. **Writes, one-lane operation and injected faults were tested in simulation only.** See the [hardware procedure](reports/validation.md) and [two recorded results](reports/nexys_a7_20261229.csv).
+The standard four-lane examples read sectors 0 and 1 before and after the write tests. Separate qualification images exercised sectors 2048 and 2049 using the same controller RTL. Each rejected an invalid command with writes disabled. Testing covered four distinct sectors on one card. See the [hardware procedure and USB comparison](reports/validation.md), [standard runs](reports/nexys_a7_20261229.csv) and [qualification runs](reports/qualification_20261229.csv).
 
 <p align="center">
   <a href="docs/images/nexys-a7.png"><img src="docs/images/nexys-a7.png" width="49%" alt="Nexys A7-100T with the AXI image running and the pass LED lit."></a>
@@ -49,7 +52,7 @@ The test establishes repeatability over two sectors on one card. It did not use 
 
 | Report | Highlights |
 | --- | --- |
-| [Verification](reports/verification.md) | All ten QuestaSim configurations passed, including write/readback, malformed responses, backpressure and removal. |
+| [Verification](reports/verification.md) | Ten controller and board configurations and sixteen additional fixture tests passed in QuestaSim. |
 | [Utilization](reports/utilization.md) | The complete native and AXI demonstrators used 1,198 and 1,353 LUTs respectively. |
 | [Post-route timing](reports/timing.md) | Both examples met 100 MHz. Review setup, hold, SD pad timing and the assumed external delays. |
 | [Reproduction](reports/reproduction.md) | Input fingerprints, clean rebuild results and a procedure for repeating the read test. |

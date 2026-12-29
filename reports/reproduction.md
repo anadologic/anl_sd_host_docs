@@ -2,7 +2,7 @@
 
 [Overview](../README.md) · [Verification](verification.md) · [Implementation](timing.md) · [Board records](validation.md)
 
-On 29 December 2026 the implementation was extracted into a fresh directory on the same Windows workstation. The extraction contained no generated projects, compiled libraries, bitstreams or reports. The clean run repeated the full QuestaSim regression and both Vivado implementations. The [physical measurements](nexys_a7_20261229.csv) were made with the original builds.
+On 29 December 2026 the implementation was extracted into a fresh directory on the same Windows workstation. The extraction contained no generated projects, compiled libraries, bitstreams or reports. The clean run repeated the full QuestaSim regression and both standard Vivado implementations. The [standard measurements](nexys_a7_20261229.csv) used the original builds. The [write tests](validation.md#write-and-restore-tests) used four separate qualification images with identical controller RTL. Their hashes appear in the [qualification CSV](qualification_20261229.csv).
 
 ## Inputs
 
@@ -13,6 +13,8 @@ For each group, sort the relative file paths in ascending order with forward sla
 | Build, examples, RTL, simulation and benches | 19 | `927cd472f0e77407553677218735faf2d281104fb383bad88d6dab808892aaa2` |
 | RTL, simulation and benches | 9 | `833fa2132024a3b5f26103737da05b3e0e8aec68260a3b046cecff4d41df6f5f` |
 | RTL only | 5 | `ae9a96859d0a5eaf52e8e5d8e3711eaf2f7720e01f17d502529e928794495dac` |
+
+The first digest identifies the inputs at the clean rebuild. Adding the commercial license to the offline bench ZIP later changed the packaging script. The updated 19-file fingerprint is `b0b0ef1824444425d9f00b00be8091412b2f25fc251c28f00f9ead5771f7d9d6`. The HDL, simulation, example and Vivado inputs are unchanged.
 
 ## Clean build comparison
 

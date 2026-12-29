@@ -2,7 +2,7 @@
 
 [Overview](../README.md) · [Hardware results](validation.md) · [Reproduction](reproduction.md)
 
-**All ten configurations passed on 29 December 2026.** QuestaSim-64 10.7c compiled the synthesizable RTL and board logic as VHDL-93 and the self-checking benches as VHDL-2008. The full run completed with no compiler or simulation warnings or errors. The [physical results](validation.md) use a separate 32 GB card.
+**All ten standard configurations and sixteen supplementary fixture tests passed on 29 December 2026.** QuestaSim-64 10.7c compiled the synthesizable RTL and board logic as VHDL-93 and the self-checking benches as VHDL-2008. The final runs completed with no compiler or simulation warnings or errors. See the [physical results](validation.md) for the 32 GB microSD tests.
 
 ## Simulation matrix
 
@@ -30,6 +30,17 @@ The behavioral model drives the bidirectional pins with a 14 ns output delay and
 | Board logic | Socket bounce, automatic test sequencing, command addresses, marker protection, final LEDs and bit-level decoding of the 115,200-baud UART frame |
 
 The controller tests shorten clock and timeout values. The board simulations shorten only the insertion and power delays. They retain the 100 MHz system clock, 400 kHz identification clock and 25 MHz data clock.
+
+## Additional fixture checks
+
+The [write and restore fixture](validation.md#write-and-restore-tests) has a separate suite. Each case ran with both control interfaces and each SD width. A command monitor checked addresses at the SD pins. The fixture simulation used shorter insertion delays and a faster UART.
+
+| Scenario | Expected outcome | Result |
+| --- | --- | --- |
+| Valid command with SW0 high | Backup matched every byte, eight reads and four writes, test pattern verified and original bytes restored | 4/4 passed |
+| SW0 low | No write | 4/4 passed |
+| Incorrect final authorization byte | No write | 4/4 passed |
+| Unexpected card capacity | No write | 4/4 passed |
 
 ## Coverage
 

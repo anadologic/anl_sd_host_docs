@@ -15,6 +15,19 @@
 | Unconstrained internal endpoints | 0 | 0 |
 | DRC / methodology violations | 0 / 0 | 0 / 0 |
 
+## Additional write and restore fixtures
+
+The [physical write tests](validation.md#write-and-restore-tests) used separate images with extra storage for the original 1,024 bytes, a PC command receiver and a restore sequencer. The same five controller RTL files and 100 MHz constraint were used. Only CMD and DAT0 carry traffic in 1-bit mode.
+
+| Control | Bus | Setup slack (ns) | Hold slack (ns) | DRC violations |
+| --- | --- | ---: | ---: | ---: |
+| Native | 1-bit | +1.318 | +0.063 | 0 |
+| Native | 4-bit | +0.844 | +0.101 | 0 |
+| AXI4-Lite | 1-bit | +1.585 | +0.050 | 0 |
+| AXI4-Lite | 4-bit | +1.503 | +0.070 | 0 |
+
+All four met timing with zero unconstrained internal endpoints. Each reported 64 SYNTH-5 methodology warnings, all for the mapping of the fixture's backup array to distributed RAM. The [resource totals](utilization.md) and individual pin margins below refer to the standard four-lane board examples.
+
 ## Individual pin margins
 
 The following are the smallest slacks per pin over both external reference checks. The direct system-clock check is more restrictive on these paths.
