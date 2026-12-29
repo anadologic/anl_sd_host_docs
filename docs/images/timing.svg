@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="404" viewBox="0 0 515 202" role="img"><title>A 512-byte sector ends with TREADY low for two clocks. Byte 511 and TLAST remain stable through both stalls until the accepting edge.</title>
+<rect x="0" y="0" width="515" height="202" rx="0" fill="#F1F6F7" stroke="none" stroke-width=".65"/>
+<rect x="228" y="7" width="136" height="165" rx="2" fill="#FCEFD9" stroke="none" stroke-width=".65"/>
+<text x="126.0" y="19" font-size="8.2" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ACCEPT</text>
+<path d="M126.0,25 L126.0,173" stroke="#BAD8DA" stroke-width="0.6"/>
+<text x="194.0" y="19" font-size="8.2" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ACCEPT</text>
+<path d="M194.0,25 L194.0,173" stroke="#BAD8DA" stroke-width="0.6"/>
+<text x="262.0" y="19" font-size="8.2" fill="#955919" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">STALL</text>
+<path d="M262.0,25 L262.0,173" stroke="#E9C896" stroke-width="0.6"/>
+<text x="330.0" y="19" font-size="8.2" fill="#955919" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">STALL</text>
+<path d="M330.0,25 L330.0,173" stroke="#E9C896" stroke-width="0.6"/>
+<text x="398.0" y="19" font-size="8.2" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ACCEPT</text>
+<path d="M398.0,25 L398.0,173" stroke="#BAD8DA" stroke-width="0.6"/>
+<text x="466.0" y="19" font-size="8.2" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">IDLE</text>
+<path d="M466.0,25 L466.0,173" stroke="#BAD8DA" stroke-width="0.6"/>
+<text x="12" y="42" font-size="9.3" fill="#162E3B" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">ACLK</text>
+<text x="12" y="74" font-size="9.3" fill="#162E3B" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">TVALID</text>
+<text x="12" y="101" font-size="9.3" fill="#162E3B" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">TREADY</text>
+<text x="12" y="129" font-size="9.3" fill="#162E3B" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">TLAST</text>
+<text x="12" y="159" font-size="9.3" fill="#162E3B" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">TDATA</text>
+<path d="M92,46 L126,46" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M126,46 L126,32" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M126,32 L160,32" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M160,32 L160,46" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M160,46 L194,46" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M194,46 L194,32" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M194,32 L228,32" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M228,32 L228,46" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M228,46 L262,46" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M262,46 L262,32" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M262,32 L296,32" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M296,32 L296,46" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M296,46 L330,46" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M330,46 L330,32" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M330,32 L364,32" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M364,32 L364,46" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M364,46 L398,46" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M398,46 L398,32" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M398,32 L432,32" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M432,32 L432,46" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M432,46 L466,46" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M466,46 L466,32" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M466,32 L500,32" stroke="#162E3B" stroke-width="1.2"/>
+<path d="M92,64 L160,64" stroke="#076E73" stroke-width="1.4"/>
+<path d="M160,64 L228,64" stroke="#076E73" stroke-width="1.4"/>
+<path d="M228,64 L296,64" stroke="#076E73" stroke-width="1.4"/>
+<path d="M296,64 L364,64" stroke="#076E73" stroke-width="1.4"/>
+<path d="M364,64 L432,64" stroke="#076E73" stroke-width="1.4"/>
+<path d="M432,64 L432,78" stroke="#076E73" stroke-width="1.4"/>
+<path d="M432,78 L500,78" stroke="#076E73" stroke-width="1.4"/>
+<path d="M92,91 L160,91" stroke="#123641" stroke-width="1.4"/>
+<path d="M160,91 L228,91" stroke="#123641" stroke-width="1.4"/>
+<path d="M228,91 L228,105" stroke="#123641" stroke-width="1.4"/>
+<path d="M228,105 L296,105" stroke="#123641" stroke-width="1.4"/>
+<path d="M296,105 L364,105" stroke="#123641" stroke-width="1.4"/>
+<path d="M364,105 L364,91" stroke="#123641" stroke-width="1.4"/>
+<path d="M364,91 L432,91" stroke="#123641" stroke-width="1.4"/>
+<path d="M432,91 L500,91" stroke="#123641" stroke-width="1.4"/>
+<path d="M92,133 L160,133" stroke="#076E73" stroke-width="1.4"/>
+<path d="M160,133 L228,133" stroke="#076E73" stroke-width="1.4"/>
+<path d="M228,133 L228,119" stroke="#076E73" stroke-width="1.4"/>
+<path d="M228,119 L296,119" stroke="#076E73" stroke-width="1.4"/>
+<path d="M296,119 L364,119" stroke="#076E73" stroke-width="1.4"/>
+<path d="M364,119 L432,119" stroke="#076E73" stroke-width="1.4"/>
+<path d="M432,119 L432,133" stroke="#076E73" stroke-width="1.4"/>
+<path d="M432,133 L500,133" stroke="#076E73" stroke-width="1.4"/>
+<path d="M92,156 L97,146" stroke="#076E73" stroke-width="1"/>
+<path d="M97,146 L155,146" stroke="#076E73" stroke-width="1"/>
+<path d="M155,146 L160,156" stroke="#076E73" stroke-width="1"/>
+<path d="M92,156 L97,166" stroke="#076E73" stroke-width="1"/>
+<path d="M97,166 L155,166" stroke="#076E73" stroke-width="1"/>
+<path d="M155,166 L160,156" stroke="#076E73" stroke-width="1"/>
+<text x="126.0" y="159" font-size="9" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">509</text>
+<path d="M160,156 L165,146" stroke="#076E73" stroke-width="1"/>
+<path d="M165,146 L223,146" stroke="#076E73" stroke-width="1"/>
+<path d="M223,146 L228,156" stroke="#076E73" stroke-width="1"/>
+<path d="M160,156 L165,166" stroke="#076E73" stroke-width="1"/>
+<path d="M165,166 L223,166" stroke="#076E73" stroke-width="1"/>
+<path d="M223,166 L228,156" stroke="#076E73" stroke-width="1"/>
+<text x="194.0" y="159" font-size="9" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">510</text>
+<path d="M228,156 L233,146" stroke="#076E73" stroke-width="1"/>
+<path d="M233,146 L427,146" stroke="#076E73" stroke-width="1"/>
+<path d="M427,146 L432,156" stroke="#076E73" stroke-width="1"/>
+<path d="M228,156 L233,166" stroke="#076E73" stroke-width="1"/>
+<path d="M233,166 L427,166" stroke="#076E73" stroke-width="1"/>
+<path d="M427,166 L432,156" stroke="#076E73" stroke-width="1"/>
+<text x="330.0" y="159" font-size="9" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">511   /   held stable</text>
+<path d="M432,156 L437,146" stroke="#076E73" stroke-width="1"/>
+<path d="M437,146 L495,146" stroke="#076E73" stroke-width="1"/>
+<path d="M495,146 L500,156" stroke="#076E73" stroke-width="1"/>
+<path d="M432,156 L437,166" stroke="#076E73" stroke-width="1"/>
+<path d="M437,166 L495,166" stroke="#076E73" stroke-width="1"/>
+<path d="M495,166 L500,156" stroke="#076E73" stroke-width="1"/>
+<text x="466.0" y="159" font-size="9" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">Idle</text>
+<text x="12" y="190" font-size="8.4" fill="#076E73" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">PACKET END</text>
+<text x="92" y="190" font-size="9" fill="#455C69" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="400">Byte numbers start at zero. Only a rising edge with TVALID and TREADY transfers data.</text>
+</svg>

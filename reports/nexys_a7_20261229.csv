@@ -1,0 +1,3 @@
+started_utc,board,design,mode,card_label,sd_width,configured_transfer_hz,first_lba,sectors_per_pass,passes,sector_reads,sector_writes,last_lba_hex,sector_count,crc32_hex,last_command,result_hex,result,bitstream_sha256
+2026-12-29T14:41:52.594701Z,Nexys A7-100T,native,read_only,32 GB microSD,4,25000000,0,2,2,4,0,039BF7FF,60553216,B85EBF2B,CMD17,00,PASS,f159d6cb2f8d0dedda145937daf1ee4048ed1f1f381fe672165b1bae9b1c21a2
+2026-12-29T14:42:07.446952Z,Nexys A7-100T,axi,read_only,32 GB microSD,4,25000000,0,2,2,4,0,039BF7FF,60553216,B85EBF2B,CMD17,00,PASS,d7a27e1c04aaa007099e0ec8c4a3ab3a7b50cd7f7b8bcec44c7d868d254c5091

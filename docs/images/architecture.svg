@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="368" viewBox="0 0 515 184" role="img"><title>Native requests or AXI4-Lite registers select sectors. Independent byte streams share a single sector buffer and a native SD command and data engine.</title>
+<rect x="0" y="0" width="515" height="184" rx="0" fill="#F1F6F7" stroke="none" stroke-width=".65"/>
+<text x="12" y="17" font-size="8.2" fill="#076E73" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">CONTROL OPTIONS</text>
+<text x="153" y="17" font-size="8.2" fill="#076E73" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">SD MEMORY HOST</text>
+<text x="398" y="17" font-size="8.2" fill="#076E73" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">CARD</text>
+<rect x="12" y="26" width="116" height="41" rx="3" fill="#123641" stroke="none" stroke-width=".65"/>
+<text x="70.0" y="42" font-size="9.8" fill="#FFFFFF" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Native request</text>
+<text x="70.0" y="57" font-size="8.3" fill="#DDF4F2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">LBA, count, direction</text>
+<rect x="12" y="78" width="116" height="41" rx="3" fill="#123641" stroke="none" stroke-width=".65"/>
+<text x="70.0" y="94" font-size="9.8" fill="#FFFFFF" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">AXI4-Lite</text>
+<text x="70.0" y="109" font-size="8.3" fill="#DDF4F2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">Registers and IRQ</text>
+<text x="70" y="75" font-size="8.0" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">or</text>
+<path d="M128,46 L140,46" stroke="#076E73" stroke-width="1"/>
+<path d="M128,98 L140,98" stroke="#076E73" stroke-width="1"/>
+<path d="M140,46 L140,98" stroke="#076E73" stroke-width="1"/>
+<path d="M140,72 L152,72" stroke="#076E73" stroke-width="1.25"/>
+<path d="M152,72 L148.0,74.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M152,72 L148.0,69.5" stroke="#076E73" stroke-width="1.35"/>
+<rect x="154" y="26" width="106" height="93" rx="3" fill="#FFFFFF" stroke="#CDDDE0" stroke-width=".65"/>
+<text x="207" y="44" font-size="10" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Sequencer</text>
+<text x="207" y="63" font-size="8.9" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">Card setup</text>
+<text x="207" y="78" font-size="8.9" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">Range check</text>
+<text x="207" y="93" font-size="8.9" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">Command status</text>
+<text x="207" y="108" font-size="8.9" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">Sector count</text>
+<rect x="12" y="134" width="116" height="40" rx="3" fill="#123641" stroke="none" stroke-width=".65"/>
+<text x="70.0" y="150" font-size="9.8" fill="#FFFFFF" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">AXI4-Stream</text>
+<text x="70.0" y="165" font-size="8.3" fill="#DDF4F2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">8 bits each way</text>
+<rect x="154" y="134" width="106" height="40" rx="3" fill="#FFFFFF" stroke="#CDDDE0" stroke-width=".65"/>
+<text x="207.0" y="150" font-size="9.8" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Sector buffer</text>
+<text x="207.0" y="165" font-size="8.3" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">512 bytes</text>
+<path d="M130,154 L152,154" stroke="#076E73" stroke-width="1.25"/>
+<path d="M130,154 L134.0,151.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M130,154 L134.0,156.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M152,154 L148.0,156.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M152,154 L148.0,151.5" stroke="#076E73" stroke-width="1.35"/>
+<rect x="285" y="26" width="88" height="148" rx="3" fill="#DDF4F2" stroke="none" stroke-width=".65"/>
+<text x="329" y="52" font-size="10" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Command</text>
+<text x="329" y="67" font-size="9" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">CRC7</text>
+<path d="M295,95 L363,95" stroke="#30AFB8" stroke-width="0.7"/>
+<text x="329" y="124" font-size="10" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Data</text>
+<text x="329" y="139" font-size="9" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">CRC16</text>
+<text x="329" y="153" font-size="8.8" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">per lane</text>
+<path d="M262,58 L283,58" stroke="#076E73" stroke-width="1.25"/>
+<path d="M262,58 L266.0,55.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M262,58 L266.0,60.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M283,58 L279.0,60.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M283,58 L279.0,55.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M262,154 L283,154" stroke="#076E73" stroke-width="1.25"/>
+<path d="M262,154 L266.0,151.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M262,154 L266.0,156.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M283,154 L279.0,156.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M283,154 L279.0,151.5" stroke="#076E73" stroke-width="1.35"/>
+<rect x="398" y="26" width="105" height="148" rx="3" fill="#123641" stroke="none" stroke-width=".65"/>
+<text x="450.5" y="48" font-size="10" fill="#FFFFFF" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">SDHC / SDXC</text>
+<text x="450.5" y="71" font-size="9" fill="#DDF4F2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">CLK and CMD</text>
+<text x="450.5" y="104" font-size="11" fill="#FFFFFF" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">3.3 V</text>
+<text x="450.5" y="136" font-size="9" fill="#DDF4F2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">DAT0 or</text>
+<text x="450.5" y="151" font-size="9" fill="#DDF4F2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">DAT[3:0]</text>
+<path d="M375,59 L396,59" stroke="#076E73" stroke-width="1.25"/>
+<path d="M375,59 L379.0,56.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M375,59 L379.0,61.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M396,59 L392.0,61.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M396,59 L392.0,56.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M375,146 L396,146" stroke="#076E73" stroke-width="1.25"/>
+<path d="M375,146 L379.0,143.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M375,146 L379.0,148.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M396,146 L392.0,148.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M396,146 L392.0,143.5" stroke="#076E73" stroke-width="1.35"/>
+</svg>
