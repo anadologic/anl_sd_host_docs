@@ -6,6 +6,8 @@ Use `anl_sd_host` when FPGA logic issues requests. The AXI4-Lite wrapper replace
 
 ![Control options, sector data paths and SD interface](images/architecture.svg)
 
+Compile `anl_sd_pkg`, `anl_sd_cmd`, `anl_sd_data` and `anl_sd_host` into one library, in that order. Add `anl_sd_host_axil` last for register control.
+
 ## Clock and configuration
 
 Use a continuous rising-edge `clk` and a synchronous active-high `rst`. Hold reset through at least two rising edges at startup. All stream and control ports share this clock. The SD clock is an output. The host uses internal clock enables for the SD edge timing.

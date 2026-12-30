@@ -12,6 +12,14 @@
 - AW and W can arrive in either order. One read and one write may be outstanding independently. Responses remain valid and stable under backpressure. Reads sample the register value at the AR handshake. A write committing on the same edge is visible on a subsequent read.
 - WSTRB selects individual bytes. Reserved bits read zero and ignore writes. Unmapped or unaligned accesses, writes to read-only registers, illegal starts and invalid soft resets return SLVERR. A successful start write acknowledges launch. Check completion separately.
 
+## Vivado IP Catalog
+
+The customer package includes this wrapper in its `ip/` folder as `anadologic.com:ip:anl_sd_host_axil:1.0`. Add that folder as an IP repository in Vivado. The registers appear as the AXI4-Lite interface `s_axi`, the sector data as the AXI4-Stream interfaces `s_axis` and `m_axis`, and the interrupt as `irq`. All of them use `s_axi_aclk` and `s_axi_aresetn`.
+
+The dialog sets the six generics. Its defaults are for 100 MHz and do not follow the connected clock, so recalculate them for another rate. It rejects half periods below 2 and an identification clock faster than the transfer clock. Vivado assigns a 4 KiB page, and the register block repeats every 256 bytes within it. Use offsets `0x00` to `0x20` only.
+
+The SD pins are plain ports. Connect CMD and each DAT line through a tri-state buffer at the top level. The `_oe_o` outputs are active high, so invert them for the `T` input of an AMD `IOBUF`.
+
 ## Register map
 
 | Offset | Access | Register | Fields |

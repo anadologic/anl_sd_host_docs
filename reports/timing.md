@@ -2,7 +2,7 @@
 
 [Overview](../README.md) · [Utilization](utilization.md) · [Reproduction](reproduction.md)
 
-**Both complete designs met the 100 MHz system clock constraint.** Vivado 2023.2 build 4029153 implemented the 4-bit examples on `xc7a100tcsg324-1`. Slack is in nanoseconds. Each pair is setup / hold.
+**Both complete designs met the 100 MHz system clock constraint.** Vivado 2023.2 build 4029153 implemented the 4-bit examples on `xc7a100tcsg324-1`. The v1.0.0 rebuild reproduced these results. The [IP Catalog checks](reproduction.md#ip-catalog-package) cover nine AMD families. Slack is in nanoseconds. Each pair is setup / hold.
 
 | Post-route check | Native | AXI4-Lite |
 | --- | ---: | ---: |

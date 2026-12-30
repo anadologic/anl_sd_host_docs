@@ -27,4 +27,4 @@ The AXI example uses 155 more LUTs and 125 more registers overall. This differen
 | Native engine within the AXI subtree | 798 | 574 |
 | Register adapter local logic within the AXI subtree | 77 | 58 |
 
-The hierarchy report assigns the 192 LUTRAMs to the board top in both runs. The standalone host still needs sector storage. Quoting only the host subtree would omit that cost. Vivado can move or combine LUTs across hierarchy boundaries. The nested rows overlap and must not be added to the parent. Counts are for the routed validation designs, with no out-of-context area guarantee.
+The hierarchy report assigns the 192 LUTRAMs to the board top in both runs. The standalone host still needs sector storage. Quoting only the host subtree would omit that cost. Vivado can move or combine LUTs across hierarchy boundaries. The nested rows overlap and must not be added to the parent. Counts are for the routed validation designs, with no out-of-context area guarantee. The [IP Catalog checks](reproduction.md#ip-catalog-package) list the AXI4-Lite host alone in nine AMD families.

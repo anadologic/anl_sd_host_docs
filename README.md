@@ -2,11 +2,11 @@
 
 **SDHC and SDXC block transfers for FPGA logic and AXI4-Lite systems**
 
-`anl_sd_host` · Engineering preview · 29 December 2026
+`anl_sd_host` · v1.0.0 · 30 December 2026
 
-[**Open the datasheet (PDF)**](docs/anl_sd_host_datasheet.pdf) · [Native interface](docs/native.md) · [AXI registers and interrupts](docs/axil.md) · [Board results](reports/validation.md) · [Release notes](CHANGELOG.md)
+[**Open the datasheet (PDF)**](docs/anl_sd_host_datasheet.pdf) · [Download v1.0.0 documentation](https://github.com/anadologic/anl_sd_host_docs/releases/download/v1.0.0/anl_sd_host_docs_v1.0.0.zip) · [Native interface](docs/native.md) · [AXI registers and interrupts](docs/axil.md) · [Board results](reports/validation.md) · [License](LICENSE) · [Release notes](CHANGELOG.md)
 
-Read and write 512-byte sectors without a processor, or let software issue requests through AXI4-Lite. The VHDL-93 host initializes the card, checks the requested range and handles SD commands, CRCs and write status. It buffers a complete sector so a failed read CRC cannot reach the application.
+Read and write 512-byte sectors without a processor, or let software issue requests through AXI4-Lite. The VHDL-93 host initializes the card, checks the requested range and handles SD commands, CRCs and write status. It buffers a complete sector so a failed read CRC cannot reach the application. The package includes synthesizable source, a Vivado IP Catalog package for the AXI4-Lite host and self-checking tests for Vivado XSim and QuestaSim.
 
 ![Native request logic or AXI4-Lite registers control a common host. Two byte streams connect the application to the sector buffer.](docs/images/architecture.svg)
 
@@ -52,13 +52,15 @@ The standard four-lane examples read sectors 0 and 1 before and after the write 
 
 | Report | Highlights |
 | --- | --- |
-| [Verification](reports/verification.md) | Ten controller and board configurations and sixteen additional fixture tests passed in QuestaSim. |
+| [Verification](reports/verification.md) | Ten controller and board configurations passed in QuestaSim and Vivado XSim, and sixteen additional fixture tests passed in QuestaSim. |
 | [Utilization](reports/utilization.md) | The complete native and AXI demonstrators used 1,198 and 1,353 LUTs respectively. |
 | [Post-route timing](reports/timing.md) | Both examples met 100 MHz. Review setup, hold, SD pad timing and the assumed external delays. |
-| [Reproduction](reports/reproduction.md) | Input fingerprints, clean rebuild results and a procedure for repeating the read test. |
+| [Reproduction](reports/reproduction.md) | Input fingerprints, clean rebuild results, the IP Catalog checks across nine AMD families and a procedure for repeating the read test. |
 
 ## Commercial IP
 
-This repository contains public documentation and test results. The VHDL source, verification environment, build scripts, board designs and host utilities are supplied separately. [Contact AnadoLogic](mailto:info@anadologic.com) for commercial access and license terms.
+The licensed package includes the VHDL-93 source, the Vivado IP Catalog package, self-checking tests, Vivado build scripts, both Nexys A7 designs and the host utilities. Individuals and organizations can purchase the IP. The purchaser may use and modify it indefinitely, with no limit on projects, products, units, sites or locations, and may sell finished products that contain it.
+
+The IP itself may not be redistributed, resold or shared with any other party. Read the complete [commercial license](LICENSE) before purchase. It disclaims warranties and limits liability to the extent permitted by law. This public repository contains documentation and test results. [Contact AnadoLogic](mailto:info@anadologic.com) to purchase.
 
 [AnadoLogic](https://www.anadologic.com/) · [Documentation notice](NOTICE.md)

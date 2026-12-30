@@ -4,6 +4,8 @@
 
 **29 December 2026. All four combinations of control interface and SD width passed read, write, readback and restore tests.** An independent USB reader verified the original bytes on the same 32 GB microSD card after the final FPGA test.
 
+These results were recorded with the engineering preview. The v1.0.0 release changes only how the two top-level entities spell their port types. Both standard images were rebuilt from the v1.0.0 source, and their configuration data is [identical to the images programmed here](reproduction.md#v100-board-image-comparison). The board tests were not repeated for v1.0.0.
+
 ## Write and restore tests
 
 | Control | SD bus | Write and readback | Restore | Fresh read against backup |
